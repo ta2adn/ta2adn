@@ -1,16 +1,44 @@
 [
   {
-    "time": "19:42:17",
-    "magnitude": 3.5,
-    "location": "EGE DENIZI",
-    "depth": 12.2,
-    "ago": "17 saat önce"
+    "time": "15:07:29",
+    "magnitude": 3.8,
+    "location": "HARUN-ISKILIP (CORUM)",
+    "depth": 6.6,
+    "ago": "19 saat önce"
   },
   {
-    "time": "02:02:30",
-    "magnitude": 3.7,
-    "location": "AKDENIZ",
-    "depth": 15.3,
-    "ago": "11 saat önce"
+    "time": "15:01:39",
+    "magnitude": 5.6,
+    "location": "YANOGLAN-ISKILIP (CORUM)",
+    "depth": 6.7,
+    "ago": "19 saat önce"
+  },
+  {
+    "time": "13:43:39",
+    "magnitude": 4.0,
+    "location": "BULGARISTAN",
+    "depth": 5.0,
+    "ago": "20 saat önce"
+  },
+  {
+    "time": "09:03:51",
+    "magnitude": 3.9,
+    "location": "DENIZGOREN-YAYLADAGI (HATAY)",
+    "depth": 17.0,
+    "ago": "1 saat önce"
+  },
+  {
+    "time": "03:57:11",
+    "magnitude": 3.6,
+    "location": "TONGUCLU-SERIK (ANTALYA)",
+    "depth": 110.5,
+    "ago": "6 saat önce"
+  },
+  {
+    "time": "02:35:17",
+    "magnitude": 3.5,
+    "location": "GIRIT ADASI ACIKLARI (AKDENIZ)",
+    "depth": 10.7,
+    "ago": "7 saat önce"
   }
 ]
