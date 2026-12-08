@@ -1,11 +1,11 @@
 {
   "current": {
-    "temperature": 2.7,
-    "feels_like": -1.2,
-    "humidity": 78,
-    "wind_speed": 11.5,
-    "code": 3,
-    "condition": "Kapalı"
+    "temperature": 4.5,
+    "feels_like": 1.0,
+    "humidity": 61,
+    "wind_speed": 7.0,
+    "code": 1,
+    "condition": "Az bulutlu"
   },
   "sun": {
     "sunrise": "08:16",
@@ -21,32 +21,32 @@
     {
       "day": "Sal",
       "code": 71,
-      "max": 4.7,
+      "max": 4.6,
       "min": 0.4
     },
     {
       "day": "Çar",
       "code": 61,
-      "max": 7.0,
-      "min": 2.2
+      "max": 6.5,
+      "min": 2.7
     },
     {
       "day": "Per",
       "code": 80,
-      "max": 9.5,
+      "max": 9.7,
       "min": 2.2
     },
     {
       "day": "Cum",
-      "code": 80,
-      "max": 11.7,
-      "min": 8.8
+      "code": 61,
+      "max": 12.0,
+      "min": 8.9
     },
     {
       "day": "Cmt",
       "code": 80,
       "max": 11.5,
-      "min": 4.5
+      "min": 5.3
     }
   ]
 }
