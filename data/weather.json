@@ -1,11 +1,11 @@
 {
   "current": {
-    "temperature": 4.5,
-    "feels_like": 1.0,
-    "humidity": 61,
-    "wind_speed": 7.0,
-    "code": 1,
-    "condition": "Az bulutlu"
+    "temperature": 4.6,
+    "feels_like": 1.2,
+    "humidity": 62,
+    "wind_speed": 7.1,
+    "code": 2,
+    "condition": "Parçalı bulutlu"
   },
   "sun": {
     "sunrise": "08:16",
@@ -21,13 +21,13 @@
     {
       "day": "Sal",
       "code": 71,
-      "max": 4.6,
+      "max": 4.7,
       "min": 0.4
     },
     {
       "day": "Çar",
       "code": 61,
-      "max": 6.5,
+      "max": 6.6,
       "min": 2.7
     },
     {
