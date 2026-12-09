@@ -1,11 +1,11 @@
 {
   "current": {
-    "temperature": 6.3,
-    "feels_like": 1.4,
-    "humidity": 75,
-    "wind_speed": 21.7,
-    "code": 61,
-    "condition": "Yağmurlu"
+    "temperature": 3.9,
+    "feels_like": 0.9,
+    "humidity": 70,
+    "wind_speed": 5.2,
+    "code": 0,
+    "condition": "Açık"
   },
   "sun": {
     "sunrise": "08:17",
@@ -15,38 +15,38 @@
     "phase": "Yeni Ay",
     "illumination": 0,
     "icon": "🌑",
-    "waxing": false
+    "waxing": true
   },
   "daily": [
     {
       "day": "Çar",
       "code": 61,
       "max": 7.4,
-      "min": 3.3
+      "min": 3.2
     },
     {
       "day": "Per",
       "code": 80,
-      "max": 10.1,
-      "min": 3.2
+      "max": 10.5,
+      "min": 3.1
     },
     {
       "day": "Cum",
-      "code": 80,
-      "max": 11.8,
+      "code": 61,
+      "max": 11.4,
       "min": 9.0
     },
     {
       "day": "Cmt",
-      "code": 61,
-      "max": 12.8,
-      "min": 5.8
+      "code": 80,
+      "max": 11.8,
+      "min": 4.9
     },
     {
       "day": "Paz",
       "code": 61,
-      "max": 6.9,
-      "min": 3.8
+      "max": 7.0,
+      "min": 2.4
     }
   ]
 }
