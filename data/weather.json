@@ -1,14 +1,14 @@
 {
   "current": {
-    "temperature": 4.6,
-    "feels_like": -0.3,
+    "temperature": 6.3,
+    "feels_like": 1.4,
     "humidity": 75,
-    "wind_speed": 19.7,
-    "code": 2,
-    "condition": "Parçalı bulutlu"
+    "wind_speed": 21.7,
+    "code": 61,
+    "condition": "Yağmurlu"
   },
   "sun": {
-    "sunrise": "08:16",
+    "sunrise": "08:17",
     "sunset": "17:35"
   },
   "moon": {
@@ -19,34 +19,34 @@
   },
   "daily": [
     {
-      "day": "Sal",
-      "code": 71,
-      "max": 4.9,
-      "min": 0.4
-    },
-    {
       "day": "Çar",
       "code": 61,
-      "max": 7.5,
+      "max": 7.4,
       "min": 3.3
     },
     {
       "day": "Per",
       "code": 80,
-      "max": 10.2,
-      "min": 2.8
+      "max": 10.1,
+      "min": 3.2
     },
     {
       "day": "Cum",
       "code": 80,
-      "max": 12.0,
+      "max": 11.8,
       "min": 9.0
     },
     {
       "day": "Cmt",
-      "code": 63,
-      "max": 12.6,
-      "min": 5.1
+      "code": 61,
+      "max": 12.8,
+      "min": 5.8
+    },
+    {
+      "day": "Paz",
+      "code": 61,
+      "max": 6.9,
+      "min": 3.8
     }
   ]
 }
