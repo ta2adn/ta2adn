@@ -1,11 +1,11 @@
 {
   "current": {
-    "temperature": 5.3,
-    "feels_like": 1.6,
-    "humidity": 86,
-    "wind_speed": 14.8,
-    "code": 61,
-    "condition": "Yağmurlu"
+    "temperature": 6.2,
+    "feels_like": 2.3,
+    "humidity": 61,
+    "wind_speed": 11.9,
+    "code": 0,
+    "condition": "Açık"
   },
   "sun": {
     "sunrise": "08:20",
@@ -13,7 +13,7 @@
   },
   "moon": {
     "phase": "Büyüyen Hilal",
-    "illumination": 14,
+    "illumination": 18,
     "icon": "🌒",
     "waxing": true
   },
@@ -21,32 +21,32 @@
     {
       "day": "Paz",
       "code": 61,
-      "max": 7.0,
-      "min": 2.0
+      "max": 7.1,
+      "min": 2.2
     },
     {
       "day": "Pzt",
       "code": 3,
-      "max": 8.1,
-      "min": 2.6
+      "max": 8.2,
+      "min": 1.4
     },
     {
       "day": "Sal",
       "code": 61,
-      "max": 8.4,
-      "min": 2.7
+      "max": 8.8,
+      "min": 1.8
     },
     {
       "day": "Çar",
       "code": 61,
-      "max": 5.0,
-      "min": 1.2
+      "max": 5.9,
+      "min": 0.6
     },
     {
       "day": "Per",
-      "code": 2,
-      "max": 6.8,
-      "min": -0.3
+      "code": 1,
+      "max": 7.6,
+      "min": 0.2
     }
   ]
 }
