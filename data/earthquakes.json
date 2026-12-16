@@ -1,16 +1,37 @@
 [
   {
-    "time": "18:26:48",
+    "time": "17:36:38",
     "magnitude": 4.0,
+    "location": "SINANDEDE-SINDIRGI (BALIKESIR)",
+    "depth": 9.0,
+    "ago": "3 saat önce"
+  },
+  {
+    "time": "14:06:53",
+    "magnitude": 3.6,
     "location": "GIRIT ADASI (AKDENIZ)",
-    "depth": 11.2,
-    "ago": "16 saat önce"
+    "depth": 3.7,
+    "ago": "7 saat önce"
+  },
+  {
+    "time": "13:45:34",
+    "magnitude": 4.8,
+    "location": "ORMANICI-PUTURGE (MALATYA)",
+    "depth": 5.0,
+    "ago": "7 saat önce"
+  },
+  {
+    "time": "12:49:41",
+    "magnitude": 3.7,
+    "location": "GIRIT ADASI (AKDENIZ)",
+    "depth": 5.5,
+    "ago": "8 saat önce"
   },
   {
     "time": "07:09:45",
     "magnitude": 3.8,
     "location": "KALEDIBI-ISKENDERUN (HATAY)",
     "depth": 12.9,
-    "ago": "3 saat önce"
+    "ago": "14 saat önce"
   }
 ]
