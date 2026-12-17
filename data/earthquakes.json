@@ -1,30 +1,16 @@
 [
   {
-    "time": "23:03:00",
-    "magnitude": 3.7,
-    "location": "GIRIT ADASI (AKDENIZ)",
-    "depth": 3.9,
-    "ago": "17 saat önce"
-  },
-  {
     "time": "13:05:20",
     "magnitude": 3.6,
     "location": "GIRIT ADASI (AKDENIZ)",
     "depth": 5.0,
-    "ago": "3 saat önce"
+    "ago": "8 saat önce"
   },
   {
     "time": "06:52:12",
     "magnitude": 3.5,
     "location": "SINANDEDE-SINDIRGI (BALIKESIR)",
     "depth": 11.7,
-    "ago": "9 saat önce"
-  },
-  {
-    "time": "02:10:26",
-    "magnitude": 3.5,
-    "location": "KARACAKAS-SOMA (MANISA)",
-    "depth": 10.2,
     "ago": "14 saat önce"
   }
 ]
