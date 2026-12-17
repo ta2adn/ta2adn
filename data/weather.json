@@ -1,9 +1,9 @@
 {
   "current": {
-    "temperature": 4.4,
-    "feels_like": 1.8,
-    "humidity": 76,
-    "wind_speed": 3.3,
+    "temperature": 3.0,
+    "feels_like": 0.4,
+    "humidity": 82,
+    "wind_speed": 3.7,
     "code": 1,
     "condition": "Az bulutlu"
   },
@@ -13,40 +13,40 @@
   },
   "moon": {
     "phase": "Büyüyen Ay",
-    "illumination": 60,
+    "illumination": 62,
     "icon": "🌔",
     "waxing": true
   },
   "daily": [
     {
-      "day": "Per",
-      "code": 2,
-      "max": 8.2,
-      "min": 0.1
-    },
-    {
       "day": "Cum",
       "code": 3,
-      "max": 11.8,
-      "min": 2.6
+      "max": 11.4,
+      "min": 3.0
     },
     {
       "day": "Cmt",
       "code": 3,
       "max": 13.9,
-      "min": 7.3
+      "min": 6.6
     },
     {
       "day": "Paz",
       "code": 3,
-      "max": 15.4,
-      "min": 10.7
+      "max": 15.5,
+      "min": 11.2
     },
     {
       "day": "Pzt",
       "code": 3,
-      "max": 15.5,
-      "min": 9.4
+      "max": 15.8,
+      "min": 9.1
+    },
+    {
+      "day": "Sal",
+      "code": 61,
+      "max": 13.4,
+      "min": 10.4
     }
   ]
 }
