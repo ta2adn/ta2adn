@@ -4,62 +4,48 @@
     "magnitude": 4.1,
     "location": "UZUNYURT-FETHIYE (MUGLA)",
     "depth": 21.5,
-    "ago": "2 saat önce"
-  },
-  {
-    "time": "11:30:47",
-    "magnitude": 4.0,
-    "location": "EGE DENIZI",
-    "depth": 18.9,
-    "ago": "14 saat önce"
-  },
-  {
-    "time": "09:17:00",
-    "magnitude": 4.2,
-    "location": "GIRIT ADASI (AKDENIZ)",
-    "depth": 1.6,
-    "ago": "16 saat önce"
+    "ago": "5 saat önce"
   },
   {
     "time": "01:17:44",
     "magnitude": 3.6,
     "location": "YALINDUZ-MURADIYE (VAN)",
     "depth": 5.0,
-    "ago": "57 dakika önce"
+    "ago": "3 saat önce"
   },
   {
     "time": "00:59:46",
     "magnitude": 3.7,
     "location": "BALAKLI-MURADIYE (VAN)",
     "depth": 5.0,
-    "ago": "1 saat önce"
+    "ago": "3 saat önce"
   },
   {
     "time": "00:45:41",
     "magnitude": 3.7,
     "location": "KOSK KOYU-MURADIYE (VAN)",
     "depth": 5.0,
-    "ago": "1 saat önce"
+    "ago": "4 saat önce"
   },
   {
     "time": "00:45:00",
     "magnitude": 3.6,
     "location": "ADAKLI-MURADIYE (VAN)",
     "depth": 22.8,
-    "ago": "1 saat önce"
+    "ago": "4 saat önce"
   },
   {
     "time": "00:36:20",
     "magnitude": 5.8,
     "location": "KOSK KOYU-MURADIYE (VAN)",
     "depth": 5.0,
-    "ago": "1 saat önce"
+    "ago": "4 saat önce"
   },
   {
     "time": "00:36:20",
     "magnitude": 5.6,
     "location": "KOSK KOYU-MURADIYE (VAN)",
     "depth": 5.0,
-    "ago": "1 saat önce"
+    "ago": "4 saat önce"
   }
 ]

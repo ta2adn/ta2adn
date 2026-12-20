@@ -1,11 +1,11 @@
 {
   "current": {
-    "temperature": 13.1,
-    "feels_like": 9.8,
-    "humidity": 72,
-    "wind_speed": 19.3,
-    "code": 2,
-    "condition": "Parçalı bulutlu"
+    "temperature": 12.7,
+    "feels_like": 9.9,
+    "humidity": 77,
+    "wind_speed": 16.7,
+    "code": 3,
+    "condition": "Kapalı"
   },
   "sun": {
     "sunrise": "08:25",
@@ -13,7 +13,7 @@
   },
   "moon": {
     "phase": "Büyüyen Ay",
-    "illumination": 81,
+    "illumination": 82,
     "icon": "🌔",
     "waxing": true
   },
@@ -21,8 +21,8 @@
     {
       "day": "Paz",
       "code": 3,
-      "max": 15.3,
-      "min": 12.6
+      "max": 15.2,
+      "min": 12.5
     },
     {
       "day": "Pzt",
