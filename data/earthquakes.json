@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "time": "18:10:03",
+    "magnitude": 3.9,
+    "location": "YAKINCAK-MURADIYE (VAN)",
+    "depth": 6.7,
+    "ago": "44 dakika önce"
+  },
+  {
+    "time": "15:40:34",
+    "magnitude": 5.4,
+    "location": "GULTEPE-MURADIYE (VAN)",
+    "depth": 5.0,
+    "ago": "3 saat önce"
+  }
+]
