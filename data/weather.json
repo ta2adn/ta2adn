@@ -1,52 +1,52 @@
 {
   "current": {
-    "temperature": 11.9,
-    "feels_like": 10.8,
-    "humidity": 82,
-    "wind_speed": 5.4,
-    "code": 1,
-    "condition": "Az bulutlu"
+    "temperature": 10.7,
+    "feels_like": 9.3,
+    "humidity": 73,
+    "wind_speed": 3.1,
+    "code": 3,
+    "condition": "Kapalı"
   },
   "sun": {
-    "sunrise": "08:25",
-    "sunset": "17:38"
+    "sunrise": "08:26",
+    "sunset": "17:39"
   },
   "moon": {
     "phase": "Büyüyen Ay",
-    "illumination": 93,
+    "illumination": 94,
     "icon": "🌔",
     "waxing": true
   },
   "daily": [
     {
-      "day": "Pzt",
-      "code": 3,
-      "max": 15.5,
-      "min": 11.2
-    },
-    {
       "day": "Sal",
       "code": 61,
-      "max": 14.4,
-      "min": 10.0
+      "max": 15.0,
+      "min": 10.3
     },
     {
       "day": "Çar",
       "code": 3,
-      "max": 15.9,
-      "min": 9.7
+      "max": 15.7,
+      "min": 10.5
     },
     {
       "day": "Per",
       "code": 3,
-      "max": 12.0,
-      "min": 8.8
+      "max": 12.9,
+      "min": 8.2
     },
     {
       "day": "Cum",
+      "code": 3,
+      "max": 11.9,
+      "min": 8.5
+    },
+    {
+      "day": "Cmt",
       "code": 61,
-      "max": 12.1,
-      "min": 9.1
+      "max": 8.5,
+      "min": 7.6
     }
   ]
 }
