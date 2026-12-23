@@ -1,14 +1,14 @@
 {
   "current": {
-    "temperature": 12.4,
-    "feels_like": 11.1,
-    "humidity": 72,
-    "wind_speed": 4.0,
+    "temperature": 10.0,
+    "feels_like": 8.1,
+    "humidity": 79,
+    "wind_speed": 6.9,
     "code": 3,
     "condition": "Kapalı"
   },
   "sun": {
-    "sunrise": "08:26",
+    "sunrise": "08:27",
     "sunset": "17:40"
   },
   "moon": {
@@ -19,34 +19,34 @@
   },
   "daily": [
     {
-      "day": "Çar",
-      "code": 3,
-      "max": 15.2,
-      "min": 10.2
-    },
-    {
       "day": "Per",
       "code": 3,
-      "max": 12.6,
-      "min": 7.8
+      "max": 13.4,
+      "min": 8.3
     },
     {
       "day": "Cum",
       "code": 80,
-      "max": 10.3,
+      "max": 10.4,
       "min": 8.3
     },
     {
       "day": "Cmt",
-      "code": 3,
-      "max": 8.9,
-      "min": 7.8
+      "code": 61,
+      "max": 8.5,
+      "min": 7.2
     },
     {
       "day": "Paz",
       "code": 61,
-      "max": 9.0,
-      "min": 7.8
+      "max": 8.7,
+      "min": 7.2
+    },
+    {
+      "day": "Pzt",
+      "code": 61,
+      "max": 7.7,
+      "min": 5.2
     }
   ]
 }
