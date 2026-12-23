@@ -1,9 +1,9 @@
 {
   "current": {
-    "temperature": 13.7,
-    "feels_like": 12.6,
-    "humidity": 67,
-    "wind_speed": 2.9,
+    "temperature": 12.4,
+    "feels_like": 11.1,
+    "humidity": 72,
+    "wind_speed": 4.0,
     "code": 3,
     "condition": "Kapalı"
   },
@@ -13,39 +13,39 @@
   },
   "moon": {
     "phase": "Dolunay",
-    "illumination": 99,
+    "illumination": 100,
     "icon": "🌕",
     "waxing": true
   },
   "daily": [
     {
       "day": "Çar",
-      "code": 61,
-      "max": 15.3,
-      "min": 10.0
+      "code": 3,
+      "max": 15.2,
+      "min": 10.2
     },
     {
       "day": "Per",
       "code": 3,
-      "max": 13.4,
+      "max": 12.6,
       "min": 7.8
     },
     {
       "day": "Cum",
       "code": 80,
-      "max": 11.5,
-      "min": 9.2
+      "max": 10.3,
+      "min": 8.3
     },
     {
       "day": "Cmt",
-      "code": 61,
-      "max": 9.5,
-      "min": 8.0
+      "code": 3,
+      "max": 8.9,
+      "min": 7.8
     },
     {
       "day": "Paz",
-      "code": 3,
-      "max": 8.9,
+      "code": 61,
+      "max": 9.0,
       "min": 7.8
     }
   ]
