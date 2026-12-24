@@ -1,9 +1,9 @@
 {
   "current": {
-    "temperature": 11.5,
-    "feels_like": 10.0,
-    "humidity": 76,
-    "wind_speed": 5.8,
+    "temperature": 9.7,
+    "feels_like": 7.5,
+    "humidity": 85,
+    "wind_speed": 10.0,
     "code": 3,
     "condition": "Kapalı"
   },
@@ -21,32 +21,32 @@
     {
       "day": "Per",
       "code": 3,
-      "max": 13.2,
+      "max": 13.4,
       "min": 7.8
     },
     {
       "day": "Cum",
-      "code": 80,
-      "max": 10.5,
-      "min": 8.5
+      "code": 61,
+      "max": 10.2,
+      "min": 8.6
     },
     {
       "day": "Cmt",
-      "code": 61,
+      "code": 63,
       "max": 8.8,
       "min": 7.0
     },
     {
       "day": "Paz",
       "code": 61,
-      "max": 8.3,
-      "min": 7.1
+      "max": 8.4,
+      "min": 7.3
     },
     {
       "day": "Pzt",
       "code": 61,
-      "max": 7.9,
-      "min": 6.2
+      "max": 8.6,
+      "min": 7.6
     }
   ]
 }
