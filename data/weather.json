@@ -1,9 +1,9 @@
 {
   "current": {
     "temperature": 6.9,
-    "feels_like": 4.1,
+    "feels_like": 3.6,
     "humidity": 88,
-    "wind_speed": 11.0,
+    "wind_speed": 14.7,
     "code": 3,
     "condition": "Kapalı"
   },
@@ -13,7 +13,7 @@
   },
   "moon": {
     "phase": "Küçülen Ay",
-    "illumination": 92,
+    "illumination": 91,
     "icon": "🌖",
     "waxing": false
   },
@@ -21,13 +21,13 @@
     {
       "day": "Paz",
       "code": 61,
-      "max": 7.8,
+      "max": 7.7,
       "min": 6.8
     },
     {
       "day": "Pzt",
       "code": 61,
-      "max": 7.5,
+      "max": 7.4,
       "min": 5.6
     },
     {
