@@ -1,8 +1,8 @@
 {
   "current": {
-    "temperature": 6.9,
-    "feels_like": 3.3,
-    "humidity": 90,
+    "temperature": 6.8,
+    "feels_like": 3.1,
+    "humidity": 89,
     "wind_speed": 17.3,
     "code": 61,
     "condition": "Yağmurlu"
@@ -13,7 +13,7 @@
   },
   "moon": {
     "phase": "Küçülen Ay",
-    "illumination": 85,
+    "illumination": 84,
     "icon": "🌖",
     "waxing": false
   },
@@ -22,13 +22,13 @@
       "day": "Pzt",
       "code": 61,
       "max": 7.2,
-      "min": 5.2
+      "min": 5.4
     },
     {
       "day": "Sal",
       "code": 61,
       "max": 10.5,
-      "min": 5.2
+      "min": 5.4
     },
     {
       "day": "Çar",
