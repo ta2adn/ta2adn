@@ -1,65 +1,107 @@
 [
   {
-    "time": "10:00:09",
+    "time": "13:27:13",
+    "magnitude": 4.7,
+    "location": "GIRIT ADASI (AKDENIZ)",
+    "depth": 5.5,
+    "ago": "15 dakika önce"
+  },
+  {
+    "time": "08:54:46",
+    "magnitude": 4.4,
+    "location": "BEYDAGI-MURADIYE (VAN)",
+    "depth": 5.0,
+    "ago": "4 saat önce"
+  },
+  {
+    "time": "07:59:27",
     "magnitude": 3.5,
     "location": "GIRIT ADASI (AKDENIZ)",
-    "depth": 4.5,
-    "ago": "19 saat önce"
+    "depth": 5.4,
+    "ago": "5 saat önce"
+  },
+  {
+    "time": "07:23:49",
+    "magnitude": 3.9,
+    "location": "GIRIT ADASI (AKDENIZ)",
+    "depth": 12.1,
+    "ago": "6 saat önce"
+  },
+  {
+    "time": "06:01:29",
+    "magnitude": 3.7,
+    "location": "GIRIT ADASI (AKDENIZ)",
+    "depth": 10.4,
+    "ago": "7 saat önce"
+  },
+  {
+    "time": "06:00:05",
+    "magnitude": 3.8,
+    "location": "GIRIT ADASI (AKDENIZ)",
+    "depth": 3.5,
+    "ago": "7 saat önce"
+  },
+  {
+    "time": "05:54:25",
+    "magnitude": 3.5,
+    "location": "GIRIT ADASI (AKDENIZ)",
+    "depth": 5.7,
+    "ago": "7 saat önce"
   },
   {
     "time": "05:14:43",
     "magnitude": 3.5,
     "location": "GIRIT ADASI (AKDENIZ)",
     "depth": 7.4,
-    "ago": "35 dakika önce"
+    "ago": "8 saat önce"
   },
   {
     "time": "04:14:45",
     "magnitude": 3.5,
     "location": "GIRIT ADASI (AKDENIZ)",
     "depth": 4.8,
-    "ago": "1 saat önce"
+    "ago": "9 saat önce"
   },
   {
     "time": "04:04:39",
     "magnitude": 3.5,
     "location": "GIRIT ADASI (AKDENIZ)",
     "depth": 6.3,
-    "ago": "1 saat önce"
+    "ago": "9 saat önce"
   },
   {
     "time": "03:29:08",
     "magnitude": 4.5,
     "location": "GIRIT ADASI (AKDENIZ)",
     "depth": 7.7,
-    "ago": "2 saat önce"
+    "ago": "10 saat önce"
   },
   {
     "time": "01:30:36",
     "magnitude": 4.7,
     "location": "GIRIT ADASI (AKDENIZ)",
     "depth": 7.0,
-    "ago": "4 saat önce"
+    "ago": "12 saat önce"
   },
   {
     "time": "01:04:06",
     "magnitude": 5.1,
     "location": "GIRIT ADASI (AKDENIZ)",
     "depth": 6.5,
-    "ago": "4 saat önce"
+    "ago": "12 saat önce"
   },
   {
     "time": "00:54:09",
     "magnitude": 3.7,
     "location": "GIRIT ADASI (AKDENIZ)",
     "depth": 5.3,
-    "ago": "4 saat önce"
+    "ago": "12 saat önce"
   },
   {
     "time": "00:06:45",
     "magnitude": 4.8,
     "location": "GIRIT ADASI (AKDENIZ)",
     "depth": 7.8,
-    "ago": "5 saat önce"
+    "ago": "13 saat önce"
   }
 ]
