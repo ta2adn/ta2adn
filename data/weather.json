@@ -1,11 +1,11 @@
 {
   "current": {
-    "temperature": 5.9,
-    "feels_like": 4.3,
+    "temperature": 4.4,
+    "feels_like": 2.5,
     "humidity": 94,
-    "wind_speed": 2.6,
-    "code": 1,
-    "condition": "Az bulutlu"
+    "wind_speed": 2.1,
+    "code": 0,
+    "condition": "Açık"
   },
   "sun": {
     "sunrise": "08:28",
@@ -13,40 +13,40 @@
   },
   "moon": {
     "phase": "Son Dördün",
-    "illumination": 57,
+    "illumination": 55,
     "icon": "🌗",
     "waxing": false
   },
   "daily": [
     {
       "day": "Per",
-      "code": 3,
-      "max": 11.4,
-      "min": 4.9
+      "code": 45,
+      "max": 11.0,
+      "min": 4.1
     },
     {
       "day": "Cum",
       "code": 3,
-      "max": 13.9,
-      "min": 6.8
+      "max": 13.8,
+      "min": 6.0
     },
     {
       "day": "Cmt",
       "code": 3,
-      "max": 14.7,
-      "min": 12.3
+      "max": 14.3,
+      "min": 11.8
     },
     {
       "day": "Paz",
       "code": 3,
-      "max": 15.0,
-      "min": 10.3
+      "max": 15.2,
+      "min": 10.6
     },
     {
       "day": "Pzt",
       "code": 61,
-      "max": 15.7,
-      "min": 10.2
+      "max": 15.5,
+      "min": 10.4
     }
   ]
 }
