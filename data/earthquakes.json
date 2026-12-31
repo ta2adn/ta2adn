@@ -1,23 +1,16 @@
 [
   {
-    "time": "18:26:59",
-    "magnitude": 4.1,
-    "location": "GIRIT ADASI (AKDENIZ)",
-    "depth": 22.6,
-    "ago": "17 saat önce"
-  },
-  {
     "time": "09:05:34",
     "magnitude": 3.5,
     "location": "YUNANISTAN",
     "depth": 124.5,
-    "ago": "2 saat önce"
+    "ago": "10 saat önce"
   },
   {
     "time": "08:20:14",
     "magnitude": 3.7,
     "location": "DOGUCA-AKHISAR (MANISA)",
     "depth": 14.7,
-    "ago": "3 saat önce"
+    "ago": "11 saat önce"
   }
 ]
