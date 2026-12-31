@@ -1,9 +1,9 @@
 {
   "current": {
-    "temperature": 4.4,
-    "feels_like": 2.5,
-    "humidity": 94,
-    "wind_speed": 2.1,
+    "temperature": 9.3,
+    "feels_like": 7.2,
+    "humidity": 73,
+    "wind_speed": 5.7,
     "code": 0,
     "condition": "Açık"
   },
@@ -13,7 +13,7 @@
   },
   "moon": {
     "phase": "Son Dördün",
-    "illumination": 55,
+    "illumination": 52,
     "icon": "🌗",
     "waxing": false
   },
@@ -21,32 +21,32 @@
     {
       "day": "Per",
       "code": 45,
-      "max": 11.0,
-      "min": 4.1
+      "max": 10.9,
+      "min": 3.9
     },
     {
       "day": "Cum",
       "code": 3,
-      "max": 13.8,
-      "min": 6.0
+      "max": 13.5,
+      "min": 5.6
     },
     {
       "day": "Cmt",
       "code": 3,
-      "max": 14.3,
-      "min": 11.8
+      "max": 14.4,
+      "min": 11.5
     },
     {
       "day": "Paz",
       "code": 3,
-      "max": 15.2,
-      "min": 10.6
+      "max": 15.7,
+      "min": 9.7
     },
     {
       "day": "Pzt",
       "code": 61,
-      "max": 15.5,
-      "min": 10.4
+      "max": 15.8,
+      "min": 10.1
     }
   ]
 }
